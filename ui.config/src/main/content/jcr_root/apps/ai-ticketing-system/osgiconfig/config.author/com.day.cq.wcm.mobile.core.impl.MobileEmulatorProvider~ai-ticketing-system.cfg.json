@@ -1,0 +1,6 @@
+{
+  "mobile.resourceTypes": [
+    "ai-ticketing-system/components/page"
+  ],
+  "README": "Indicate which page resource types should display the mobile emulators."
+}

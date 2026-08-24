@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+          xmlns:oak="http://jackrabbit.apache.org/oak/ns/1.0"
+          jcr:primaryType="oak:QueryIndexDefinition"
+          async="[async,nrt]"
+          compatVersion="{Long}2"
+          evaluatePathRestrictions="{Boolean}true"
+          includedPaths="[/content/ai-ticketing-system/data/tickets]"
+          queryPaths="[/content/ai-ticketing-system/data/tickets]"
+          type="lucene">
+    <indexRules jcr:primaryType="nt:unstructured">
+        <nt:unstructured jcr:primaryType="nt:unstructured">
+            <properties jcr:primaryType="nt:unstructured">
+                <resourceType
+                    jcr:primaryType="nt:unstructured"
+                    name="sling:resourceType"
+                    propertyIndex="{Boolean}true"/>
+                <status
+                    jcr:primaryType="nt:unstructured"
+                    name="status"
+                    propertyIndex="{Boolean}true"/>
+                <titleLower
+                    jcr:primaryType="nt:unstructured"
+                    analyzed="{Boolean}false"
+                    name="titleLower"
+                    propertyIndex="{Boolean}true"/>
+                <updatedAt
+                    jcr:primaryType="nt:unstructured"
+                    name="updatedAt"
+                    ordered="{Boolean}true"
+                    propertyIndex="{Boolean}true"/>
+            </properties>
+        </nt:unstructured>
+    </indexRules>
+</jcr:root>

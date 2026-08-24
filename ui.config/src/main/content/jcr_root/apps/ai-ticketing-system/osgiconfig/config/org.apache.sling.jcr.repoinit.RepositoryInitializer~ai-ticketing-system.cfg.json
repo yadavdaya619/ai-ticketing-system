@@ -1,0 +1,12 @@
+{
+    "scripts": [
+        "create path (sling:OrderedFolder) /content/dam/ai-ticketing-system",
+        "create path (nt:unstructured) /content/dam/ai-ticketing-system/jcr:content",
+        "set properties on /content/dam/ai-ticketing-system/jcr:content\n  set cq:conf{String} to /conf/ai-ticketing-system\n  set jcr:title{String} to \"AI Ticketing System\"\nend",
+        "create path (sling:Folder) /content/ai-ticketing-system/data/tickets",
+        "create service user ai-ticketing-system-tickets-service with path system/cq:services/ai-ticketing-system",
+        "set principal ACL for ai-ticketing-system-tickets-service\n  allow jcr:read,rep:write on /content/ai-ticketing-system/data/tickets\nend",
+        "create service user ai-ticketing-system-ticket-users-reader with path system/cq:services/ai-ticketing-system",
+        "set principal ACL for ai-ticketing-system-ticket-users-reader\n  allow jcr:read on /home/groups\n  allow jcr:read on /home/users\nend"
+    ]
+}

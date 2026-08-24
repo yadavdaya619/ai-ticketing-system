@@ -1,0 +1,6 @@
+{
+    "user.mapping": [
+        "ai-ticketing-system.core:tickets=[ai-ticketing-system-tickets-service]",
+        "ai-ticketing-system.core:ticket-users=[ai-ticketing-system-ticket-users-reader]"
+    ]
+}

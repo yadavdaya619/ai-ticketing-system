@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/apps/ai-ticketing-system/clientlibs"/>
+    <filter root="/apps/ai-ticketing-system/components"/>
+    <filter root="/apps/ai-ticketing-system/i18n"/>
+    <filter root="/oak:index/aiTicketingTickets-1-custom-1"/>
+</workspaceFilter>

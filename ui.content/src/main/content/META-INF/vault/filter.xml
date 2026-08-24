@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/ai-ticketing-system" mode="merge"/>
+    <filter root="/content/ai-ticketing-system" mode="merge"/>
+    <filter root="/content/dam/ai-ticketing-system" mode="merge">
+        <exclude pattern="/content/dam/ai-ticketing-system(/.*)?"/>
+        <include pattern="/content/dam/ai-ticketing-system/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/ai-ticketing-system/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/ai-ticketing-system" mode="merge"/>
+</workspaceFilter>
