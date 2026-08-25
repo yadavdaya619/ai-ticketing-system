@@ -1,13 +1,20 @@
 {
     "compilerOptions": {
-        "target": "es5",
+        "target": "es2017",
         "module": "es6",
+        "moduleResolution": "node",
         "baseUrl": "../ui.frontend",
         "removeComments": true,
         "allowJs": true,
         "preserveConstEnums": true,
         "allowSyntheticDefaultImports": true,
-        "sourceMap": true
+        "sourceMap": true,
+        "strict": false,
+        "jsx": "preserve",
+        "esModuleInterop": true
     },
-    "include": [ "./src/**/*.ts" ]
+    "include": [
+        "./src/main/**/*.ts",
+        "./src/main/**/*.vue"
+    ]
 }

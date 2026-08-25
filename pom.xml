@@ -119,8 +119,8 @@
           <artifactId>frontend-maven-plugin</artifactId>
           <version>${frontend-maven-plugin.version}</version>
           <configuration>
-            <nodeVersion>v16.17.0</nodeVersion>
-            <npmVersion>8.15.0</npmVersion>
+            <nodeVersion>v20.18.0</nodeVersion>
+            <npmVersion>10.8.2</npmVersion>
           </configuration>
           <executions>
             <execution>
@@ -517,6 +517,12 @@ Bundle-DocURL:
         <groupId>com.adobe.aem</groupId>
         <artifactId>aem-sdk-api</artifactId>
         <version>${aem.sdk.api}</version>
+        <scope>provided</scope>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.sling</groupId>
+        <artifactId>org.apache.sling.servlets.annotations</artifactId>
+        <version>1.2.6</version>
         <scope>provided</scope>
       </dependency>
       <dependency>

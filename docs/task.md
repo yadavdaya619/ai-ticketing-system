@@ -50,32 +50,32 @@ Locked 2026-08-24 in `requirements-analysis.md` and `spec.md`. Do not reopen dur
 
 ## Phase 4 — Application Services
 
-- [ ] Implement ticket orchestration service.
-- [ ] Implement comment service.
-- [ ] Implement eligible-user lookup from group `ticket-agents` (cap 100, no user-tree query).
-- [ ] Generate IDs, creator identities, and timestamps only on the backend.
-- [ ] Normalize repository and validation failures into stable application errors.
-- [ ] Add service-level tests for not found, conflict, invalid assignee, and commit failure.
+- [x] Implement ticket orchestration service.
+- [x] Implement comment service.
+- [x] Implement eligible-user lookup from group `ticket-agents` (cap 100, no user-tree query).
+- [x] Generate IDs, creator identities, and timestamps only on the backend.
+- [x] Normalize repository and validation failures into stable application errors.
+- [x] Add service-level tests for not found, conflict, invalid assignee, and commit failure.
 
 ## Phase 5 — JSON API
 
-- [ ] Package API resource nodes below `/content/ai-ticketing-system/api`.
-- [ ] Implement resource-type servlets for list, create, item, status, comments, and users.
-- [ ] Parse suffix ticket IDs safely.
-- [ ] Require JSON content types for mutations.
-- [ ] Return consistent success and error payloads.
-- [ ] Enforce authentication and CSRF protection.
-- [ ] Add servlet tests for status codes, validation, and authorization.
-- [ ] Add Dispatcher allow rules for exact API paths and required methods.
-- [ ] Disable caching for personalized API responses.
+- [x] Package API resource nodes below `/content/ai-ticketing-system/api`.
+- [x] Implement resource-type servlets for list, create, item, status, comments, and users.
+- [x] Parse suffix ticket IDs safely.
+- [x] Require JSON content types for mutations.
+- [x] Return consistent success and error payloads.
+- [x] Enforce authentication and CSRF protection.
+- [x] Add servlet tests for status codes, validation, and authorization.
+- [x] Add Dispatcher allow rules for exact API paths and required methods.
+- [x] Disable caching for personalized API responses.
 
 ## Phase 6 — AEM Component and Page
 
-- [ ] Create the `ticket-dashboard` component definition.
-- [ ] Add an HTL mount element with safe configuration.
-- [ ] Add the component to the appropriate template policy.
-- [ ] Create `/content/ai-ticketing-system/us/en/tickets`.
-- [ ] Verify direct page access and component client-library loading.
+- [x] Create the `ticket-dashboard` component definition.
+- [x] Add an HTL mount element with safe configuration.
+- [x] Add the component to the appropriate template policy.
+- [x] Create `/content/ai-ticketing-system/us/en/tickets`.
+- [x] Verify direct page access and component client-library loading.
 
 ## Phase 7 — Vue 3 and Tailwind
 

@@ -63,6 +63,23 @@ module.exports = {
     },
     {
       ...libsBaseConfig,
+      name: 'clientlib-ticketing',
+      categories: ['ai-ticketing-system.ticketing'],
+      assets: {
+        js: {
+          cwd: 'clientlib-ticketing',
+          files: ['**/*.js'],
+          flatten: false
+        },
+        css: {
+          cwd: 'clientlib-ticketing',
+          files: ['**/*.css'],
+          flatten: false
+        }
+      }
+    },
+    {
+      ...libsBaseConfig,
       name: 'clientlib-site',
       categories: ['ai-ticketing-system.site'],
       dependencies: ['ai-ticketing-system.dependencies'],

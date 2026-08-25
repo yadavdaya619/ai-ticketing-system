@@ -11,3 +11,28 @@ $include "./default_filters.any"
 
 # Allow manifest.webmanifest files located in the content
 /0102 { /type "allow" /extension "webmanifest" /path "/content/*/manifest" }
+
+# -----------------------------------------------------------------------
+# AI Ticketing System — JSON API allow rules
+# Only the exact selectors and HTTP methods used by the API are allowed.
+# -----------------------------------------------------------------------
+
+# Ticket list/search — GET only
+/0200 { /type "allow" /method "GET"  /extension "json" /selectors "list"     /path "/content/ai-ticketing-system/api/tickets" }
+
+# Ticket create — POST only
+/0201 { /type "allow" /method "POST" /extension "json" /selectors "create"   /path "/content/ai-ticketing-system/api/tickets" }
+
+# Ticket read (GET) and update (PUT) — suffix is the ticket UUID
+/0202 { /type "allow" /method "GET"  /extension "json" /selectors "item"     /path "/content/ai-ticketing-system/api/tickets" }
+/0203 { /type "allow" /method "PUT"  /extension "json" /selectors "item"     /path "/content/ai-ticketing-system/api/tickets" }
+
+# Ticket status transition — POST only
+/0204 { /type "allow" /method "POST" /extension "json" /selectors "status"   /path "/content/ai-ticketing-system/api/tickets" }
+
+# Comments list (GET) and add (POST)
+/0205 { /type "allow" /method "GET"  /extension "json" /selectors "comments" /path "/content/ai-ticketing-system/api/tickets" }
+/0206 { /type "allow" /method "POST" /extension "json" /selectors "comments" /path "/content/ai-ticketing-system/api/tickets" }
+
+# Eligible users — GET only
+/0207 { /type "allow" /method "GET"  /extension "json" /selectors "list"     /path "/content/ai-ticketing-system/api/users" }

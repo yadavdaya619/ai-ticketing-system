@@ -1,0 +1,14 @@
+<!--
+  ticket-dashboard.html
+  The mount div is declared first so the JS bundle always finds #ticket-app in the
+  DOM when it executes. The clientlib is included after the div so the browser parses
+  the element before the script runs.
+-->
+<div id="ticket-app"
+     data-api-base="/content/ai-ticketing-system/api"
+     data-csrf-endpoint="/libs/granite/csrf/token.json">
+</div>
+
+<sly data-sly-use.clientlib="/libs/granite/sightly/templates/clientlib.html">
+    <sly data-sly-call="${clientlib.all @ categories='ai-ticketing-system.ticketing'}"/>
+</sly>

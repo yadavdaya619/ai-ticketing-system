@@ -14,14 +14,12 @@ module.exports = merge(common, {
                     preset: ['default', {
                         calc: true,
                         convertValues: true,
-                        discardComments: {
-                            removeAll: true
-                        },
+                        discardComments: { removeAll: true },
                         discardDuplicates: true,
                         discardEmpty: true,
                         mergeRules: true,
                         normalizeCharset: true,
-                        reduceInitial: true, // This is since IE11 does not support the value Initial
+                        reduceInitial: true,
                         svgo: true
                     }],
                 }
@@ -29,10 +27,10 @@ module.exports = merge(common, {
         ],
         splitChunks: {
             cacheGroups: {
-                main: {
+                site: {
                     chunks: 'all',
                     name: 'site',
-                    test: 'main',
+                    test: /[\\/]site[\\/]/,
                     enforce: true
                 }
             }

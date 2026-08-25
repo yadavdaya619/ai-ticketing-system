@@ -5,3 +5,10 @@
 #
 
 $include "./default_rules.any"
+
+# -----------------------------------------------------------------------
+# AI Ticketing System — do not cache personalised API responses
+# The servlets already set Cache-Control: private, no-store; this rule
+# ensures the Dispatcher never stores these responses in its cache.
+# -----------------------------------------------------------------------
+/0100 { /type "deny" /url "/content/ai-ticketing-system/api/*" }
