@@ -1,6 +1,8 @@
 # Code Review Notes
 
-Self-review of `core/`, `ui.apps/`, and `ui.frontend/` performed 2026-08-26. One Git commit (`d289218`) contains the full codebase; findings below are from static review of current sources, cross-checked against `acceptance-criteria.md`, `api-contract.md`, and `tool-workflow.md`.
+# Code Review Notes
+
+Self-review of `core/`, `ui.apps/`, and `ui.frontend/` performed on 2026-08-28. The codebase progression is tracked across recent commits including `d4de3a1` ("commiting till phase 3"), `82c0435` ("code committed till project working"), `7c7ec14` ("phase 8 and 9 completed"), and the final commit `c5eb986` ("last commit to save all the file changes"); findings below reflect the static review of current sources at HEAD (`c5eb986`), cross-checked against `acceptance-criteria.md`, `api-contract.md`, and `tool-workflow.md`.
 
 ---
 
